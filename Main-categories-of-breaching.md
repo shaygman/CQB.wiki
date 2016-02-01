@@ -36,12 +36,12 @@
 * Gate hook attached to gate
 * Work with vehicles
 * Gate pull attached to hook
-* Work with vehicles
 
 
 
 
-* **● Ballistic**
+
+* **Ballistic**
 * Personal weapon
 * Shotgun included
 * Benelli
