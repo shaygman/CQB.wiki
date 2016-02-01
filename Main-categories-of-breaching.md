@@ -1,4 +1,4 @@
-● Mechanical
+* ● Mechanical
 ○ Battering ram Enforcer
 ○ Thors Hammer
 ○ Circular saw
