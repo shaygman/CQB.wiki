@@ -37,3 +37,51 @@
 * Work with vehicles
 * Gate pull attached to hook
 * Work with vehicles
+
+
+
+
+* **● Ballistic**
+* Personal weapon
+* Shotgun included
+* Benelli
+* Mossberg 500
+* Shorty Serbu
+* 870MCS
+* 870 normal
+* Mil shotguns thread m4carbine
+* KAC Masterkey
+* M26 Modular Accessory Shotgun System
+* MAUL
+* Thermal
+* PECU (Arc welder; Portable Exothermic Cutting Unit) exothermic torch
+* BROCO thermal torch (Mini thermic cutting kit)
+* TEC handheld cutting torch (https://www.youtube.com/watch?v=NffWE754DdY)
+* Explosive/EMOE
+* Flex linear charge (Nonrigid;
+* Cutting)
+* Linefolding
+* linear charge
+* Slidinghinge
+* (uli knot) charge
+* Bar mine
+* Water impulse charge (Pushing)
+* Pole/hockeypuck charge
+* General Purpose Charge
+* Port charge (Breaching pole)
+* Firehose charge
+* Wallbanger
+* Silhouette/oval charges
+* SLAP charge
+* Doughnut charge
+* Satchel (M37 or M183)
+* M112 Breaching Charge Bag
+* Frame charge
+* UShaped
+* charge
+* Chainlink
+* ladder charge
+* Ladder charge
+* Rubber strip charge
+* SIMON rifle grenade
+* Sheet Charge
