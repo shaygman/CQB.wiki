@@ -45,7 +45,7 @@ _**Blast wave protection**_
 * protection
 
 
-_**Calculations_**
+_**Calculations**_
 * Net Explosive Weight (NEW)
 * Safe Stacking Distance/Minimum Safe Distance/Standoff
 * Internal Residue Overpressure
