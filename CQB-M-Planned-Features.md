@@ -1,6 +1,7 @@
 Models
 Main categories of breaching:
-● Mechanical
+
+■ Mechanical
 ○ Battering ram Enforcer
 ○ Thors Hammer
 ○ Circular saw
@@ -10,6 +11,7 @@ Main categories of breaching:
 ■ Through fences
 ○ Chainsaw
 ○ Hydraulic door opener
+
 ■ Set up on door
 ■ Stand off slightly
 ■ Operate lever, opens door
@@ -39,8 +41,12 @@ Main categories of breaching:
 ■ Work with vehicles
 ○ Gate pull attached to hook
 ■ Work with vehicles
+
+
+
 ● Ballistic
 ○ Personal weapon
+
 ■ Shotgun included
 ● Benelli
 ● Mossberg 500
@@ -51,10 +57,14 @@ Main categories of breaching:
 ○ KAC Masterkey
 ○ M26 Modular Accessory Shotgun System
 ○ MAUL
+
+
 ● Thermal
 ○ PECU (Arc welder; Portable Exothermic Cutting Unit) exothermic torch
 ○ BROCO thermal torch (Mini thermic cutting kit)
 ○ TEC handheld cutting torch (https://www.youtube.com/watch?v=NffWE754DdY)
+
+
 ● Explosive/EMOE
 ○ Flex linear charge (Nonrigid;
 Cutting)
@@ -84,6 +94,9 @@ ladder charge
 ○ SIMON rifle grenade
 ○ Sheet Charge
 Scripting
+
+
+
 ● AI
 ○ Disorientation
 ○ Setcaptive state for a second
@@ -112,9 +125,15 @@ Contact MilesTeg.
 Features
 ● Daisychain
 ● Folding Light Infantry Periscope
+
+
+
 ● Grenade
 ○ Lessen grenade time
 ○ Fuse around 4 times
+
+
+
 ○ Throwing with different throws
 ■ Soft throw (from the side)
 ■ Hard throw
@@ -144,6 +163,9 @@ Features
 ○ Behind walls/corners/objects
 ○ Eareye
 protection
+
+
+
 ● Calculations
 ○ Net Explosive Weight (NEW)
 ○ Safe Stacking Distance/Minimum Safe Distance/Standoff
@@ -207,6 +229,9 @@ Kit:
 ○ http://www.armaholic.com/page.php?id=23973 ●
 Explosive pouches and backpacks.
 Weapons:
+
+
+
 ● MP5
 ○ A3
 ○ SD6
@@ -218,6 +243,9 @@ Weapons:
 ● M203 on side, mitigating barrel offset
 ● Canting
 ● Bayonets
+
+
+
 ● Flashbang
 ○ http://forums.bistudio.com/showthread.php?157064Flashbang
 ○ Permission to use the above scripting and sources if needed.
@@ -243,6 +271,9 @@ Unit (TAGE):
 ● Hammershotgun
 backpouch
 ● Nomex balaclava
+
+
+
 UI
 ● Placement
 ● Use of specific items or charges
