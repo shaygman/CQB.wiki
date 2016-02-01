@@ -18,24 +18,24 @@ _**Types of grenades**_
 * Concussion grenade
 
 
-_** IED/booby trap check**_
+_**IED/booby trap check**_
 * Check around door using interaction menu with animation
 * Booby traps
 * Tripwire
 
 
-_** Grenades**_
+_**Grenades**_
 * Low throw
 * High throw
 
 
-_** Blast wave (Overpressure)**_
+_**Blast wave (Overpressure)**_
 * Mach Stem
 * Ricochet
 * Fragmentation
 
 
-_** Blast wave protection**_
+_**Blast wave protection**_
 * Ballistic blanket
 * Ballistic shield
 * Flexible body armour
@@ -52,12 +52,12 @@ _**Calculations_**
 * Initial blast overpressure
 
 
-_** Locked doors**_
+_**Locked doors**_
 * ALiVE scripting(?)
 * Module(?)
 
 
-_**_Enemy perspective (Blast Effects)**_
+_**Enemy perspective (Blast Effects)**_
 * Shock, disorientation
 
 
@@ -71,7 +71,7 @@ _**Walls**_
 * Brick (Hollow)
 
 
-_** Doors**_
+_**Doors**_
 * Reinforced (Steel Project Door/Industrial fire door)
 * Wood
 * Metal
