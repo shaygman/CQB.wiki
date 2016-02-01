@@ -1,18 +1,18 @@
 *** Features**
-* ● Daisychain
-* ● Folding Light Infantry Periscope
-* ● Grenade
-* ○ Lessen grenade time
-* ○ Fuse around 4 times
-* ○ Throwing with different throws
-* ■ Soft throw (from the side)
-* ■ Hard throw
-* ■ Under
-* ■ Over
-* ■ Cooking grenades
+* Daisychain
+* Folding Light Infantry Periscope
+* Grenade
+* Lessen grenade time
+* Fuse around 4 times
+* Throwing with different throws
+* Soft throw (from the side)
+* Hard throw
+* Under
+* Over
+* Cooking grenades
 
 
-_***Types of grenades**_
+_**Types of grenades**_
 * NFDD
 * Multibang
 * Concussion grenade
