@@ -1,4 +1,4 @@
-** Features**
+**Features**
 * Daisychain
 * Folding Light Infantry Periscope
 * Grenade
@@ -66,7 +66,7 @@ _**Random Furniture (Clutter)**_
 * Chairs
 
 
-_** Walls**_
+_**Walls**_
 * Brick (Reinforced)
 * Brick (Hollow)
 
